@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: MyUIRestDbService
+  datasource:
+    url: jdbc:h2:D:/JavaProject/MyUIRestDbService/students
+  jpa:
+    hibernate:
+      ddl-auto: update
+  h2:
+    console.enabled: true
+server:
+    port: 8084
